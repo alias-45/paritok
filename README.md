@@ -69,16 +69,6 @@ dist/tokenizer.bundle.js  Prebuilt cl100k_base tokenizer, no build step needed t
 icons/                 Extension icons
 ```
 
-## A note on the Paritok API shape
-
-Paritok's own API docs weren't available while building this, so
-`src/background.js` assumes an OpenAI-compatible
-`POST {baseUrl}/chat/completions` endpoint (the common shape for hosted GPU
-inference), with the base URL, model name, and API key all editable from the
-popup. If Paritok's real request/response format differs, `callParitok()` in
-`src/background.js` is the only place that needs to change — every other
-file talks to Paritok only through that function.
-
 ## Rebuilding the tokenizer bundle
 
 The prebuilt tokenizer at `dist/tokenizer.bundle.js` is checked in so the
