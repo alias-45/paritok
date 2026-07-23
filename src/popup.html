@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Paritok Trim</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="28" height="28" />
+    <h1>Paritok Trim</h1>
+  </header>
+
+  <section class="pt-stats">
+    <div class="pt-stat">
+      <span class="pt-stat-value" id="stat-compressions">0</span>
+      <span class="pt-stat-label">prompts trimmed</span>
+    </div>
+    <div class="pt-stat">
+      <span class="pt-stat-value" id="stat-pct">0%</span>
+      <span class="pt-stat-label">avg. tokens saved</span>
+    </div>
+    <div class="pt-stat">
+      <span class="pt-stat-value" id="stat-tokens">0</span>
+      <span class="pt-stat-label">tokens saved total</span>
+    </div>
+  </section>
+
+  <form id="settings-form">
+    <label>
+      Paritok API key
+      <input type="password" id="apiKey" placeholder="pk-..." autocomplete="off" />
+    </label>
+    <label>
+      Offer to trim above
+      <div class="pt-inline">
+        <input type="number" id="autoThreshold" min="0" step="10" />
+        <span>tokens</span>
+      </div>
+    </label>
+    <button type="submit" class="pt-save-btn">Save settings</button>
+    <p class="pt-save-msg" id="save-msg" hidden>Saved.</p>
+  </form>
+
+  <footer>
+    Built with <a href="https://github.com/Paritok-official/paritok-4b-v1" target="_blank" rel="noopener">Paritok</a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

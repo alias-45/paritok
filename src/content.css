@@ -1,0 +1,89 @@
+#paritok-trim-panel {
+  position: fixed;
+  right: 20px;
+  bottom: 100px;
+  z-index: 999999;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0f3d3e;
+  color: #f0ecE0;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+  padding: 10px 12px;
+  max-width: 280px;
+  display: none;
+}
+
+#paritok-trim-panel .pt-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#paritok-trim-panel .pt-badge {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #f0ecE0;
+  background: #3a6364;
+  padding: 4px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+#paritok-trim-panel .pt-btn {
+  font-size: 12px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+#paritok-trim-panel .pt-btn:hover {
+  opacity: 0.88;
+}
+
+#paritok-trim-panel .pt-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+#paritok-trim-panel .pt-trim-btn {
+  background: #c9a227;
+  color: #0f3d3e;
+}
+
+#paritok-trim-panel .pt-diff {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #3a6364;
+}
+
+#paritok-trim-panel .pt-diff-stats {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+#paritok-trim-panel .pt-diff-actions {
+  display: flex;
+  gap: 6px;
+}
+
+#paritok-trim-panel .pt-btn-primary {
+  background: #c9a227;
+  color: #0f3d3e;
+}
+
+#paritok-trim-panel .pt-btn-ghost {
+  background: transparent;
+  color: #f0ecE0;
+  border: 1px solid #3a6364;
+}
+
+#paritok-trim-panel .pt-error {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #f0b0a0;
+}

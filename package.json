@@ -1,0 +1,14 @@
+{
+  "name": "paritok-trim",
+  "version": "0.1.0",
+  "description": "Browser extension that compresses ChatGPT/Claude prompts with Paritok before sending, and shows the token savings.",
+  "private": true,
+  "license": "Apache-2.0",
+  "scripts": {
+    "build:tokenizer": "esbuild build-src/tokenizer-entry.js --bundle --format=iife --outfile=dist/tokenizer.bundle.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.1",
+    "gpt-tokenizer": "^3.4.0"
+  }
+}
