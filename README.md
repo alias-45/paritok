@@ -80,6 +80,6 @@ npm install
 npx esbuild build-src/tokenizer-entry.js --bundle --format=iife --outfile=dist/tokenizer.bundle.js
 ```
 
-## License
+## License.
 
 Apache 2.0 — see [LICENSE](LICENSE).
